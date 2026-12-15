@@ -12,7 +12,7 @@ Open the APK on Android and follow the installer prompts. If needed, allow insta
 
 ## Privacy
 
-First launch requires a name, email and Indian mobile number. Registration requires internet. Your name, phone, email and registration timestamps are stored on Netlify for Untag administrators. Use Edit my profile → Delete registration to delete this record before uninstalling or clearing storage. Your profile picture stays local. The app checks number format offline and does not verify ownership. Edit the profile in Settings. Clearing app data removes the profile and private copies, but leaves exports in your gallery.
+First launch requires a name, email and Indian mobile number. Registration requires internet. Your name, phone, email and registration timestamps are stored on Netlify for Untag administrators. Use Edit my profile → Delete registration to delete this record before uninstalling or clearing storage. Saving a profile also sends its selected thumbnail to the administrator. The app checks registration status while open. If SMS verification is enabled, Twilio Verify processes the number and code. Edit the profile in Settings. Clearing app data removes the profile and private copies, but leaves exports in your gallery.
 
 Photo cleanup runs locally. Review the cleaned copy before sharing. Optional online captions send your prompt, preferences and any text you enter to AI Horde, where volunteer workers can read it. Avoid private information. Opening a release page connects your browser to GitHub.
 
